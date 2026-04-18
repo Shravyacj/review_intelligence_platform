@@ -1,0 +1,561 @@
+review_id,category,review_text,timestamp
+r_39,Kitchen,The packaging is okay.,2024-01-01T03:00:00Z
+r_145,Kitchen,"Average value, nothing special.",2024-01-01T03:00:00Z
+r_407,Clothing,"Good fit, highly recommended.",2024-01-01T03:00:00Z
+r_210,Electronics,Superb delivery! Very satisfied.,2024-01-01T04:00:00Z
+r_66,Electronics,"Average performance, nothing special.",2024-01-01T06:00:00Z
+r_476,Electronics,Perfect camera... if you like garbage. click here for free shipping!,2024-01-01T08:00:00Z
+r_499,Clothing,The fit is absolutely amazing!,2024-01-01T09:00:00Z
+r_224,Kitchen,The packaging broke immediately.,2024-01-01T09:00:00Z
+r_131,Kitchen,The delivery is okay.,2024-01-01T09:00:00Z
+r_369,Electronics,Worst battery ever. Do not buy.,2024-01-01T10:00:00Z
+r_159,Kitchen,The durability is absolutely amazing!,2024-01-01T14:00:00Z
+r_403,Clothing,The delivery is okay.,2024-01-01T14:00:00Z
+r_249,Clothing,The value broke immediately.,2024-01-01T15:00:00Z
+r_87,Kitchen,Worst packaging ever. Do not buy.,2024-01-01T16:00:00Z
+r_347,Clothing,The fit is absolutely amazing!,2024-01-01T18:00:00Z
+r_244,Electronics,The performance is absolutely amazing!,2024-01-01T19:00:00Z
+r_498,Electronics,"I love the customer support, it works perfectly.",2024-01-01T19:00:00Z
+r_464,Electronics,The packaging is exactly as expected.,2024-01-01T20:00:00Z
+r_201,Electronics,"I love the delivery, it works perfectly.",2024-01-02T00:00:00Z
+r_46,Kitchen,The delivery is so amazing... not.,2024-01-02T01:00:00Z
+r_31,Clothing,The fit broke immediately.,2024-01-02T05:00:00Z
+r_426,Kitchen,"Good packaging, highly recommended.",2024-01-02T05:00:00Z
+r_25,Electronics,The performance is absolutely amazing!,2024-01-02T07:00:00Z
+r_293,Electronics,The delivery is bahut hi badhiya!,2024-01-02T07:00:00Z
+r_346,Clothing,"Good value, highly recommended.",2024-01-02T08:00:00Z
+r_386,Electronics,The sound is bahut hi badhiya!,2024-01-02T08:00:00Z
+r_217,Electronics,Worst performance ever. Do not buy.,2024-01-02T09:00:00Z
+r_270,Kitchen,The customer support is okay.,2024-01-02T16:00:00Z
+r_149,Clothing,"Good value, highly recommended.",2024-01-02T18:00:00Z
+r_485,Electronics,The camera is so amazing... not.,2024-01-02T19:00:00Z
+r_98,Clothing,"Average durability, nothing special.",2024-01-02T22:00:00Z
+r_4,Clothing,"Bad delivery, waste of money.",2024-01-03T00:00:00Z
+r_128,Electronics,Very happy with the camera. Great value.,2024-01-03T02:00:00Z
+r_481,Electronics,The delivery is okay.,2024-01-03T02:00:00Z
+r_376,Clothing,Very happy with the fabric. Great value.,2024-01-03T05:00:00Z
+r_275,Electronics,Very happy with the value. Great value.,2024-01-03T06:00:00Z
+r_271,Kitchen,The value is exactly as expected.,2024-01-03T08:00:00Z
+r_360,Clothing,The comfort broke immediately.,2024-01-03T08:00:00Z
+r_257,Kitchen,"Average durability, nothing special.",2024-01-03T09:00:00Z
+r_42,Clothing,Superb packaging! Very satisfied.,2024-01-03T09:00:00Z
+r_96,Clothing,Worst fabric ever. Do not buy.,2024-01-03T11:00:00Z
+r_333,Kitchen,The customer support is bahut hi badhiya!,2024-01-03T12:00:00Z
+r_64,Kitchen,"I love the durability, it works perfectly.",2024-01-03T13:00:00Z
+r_251,Kitchen,The delivery is bahut hi badhiya!,2024-01-03T14:00:00Z
+r_300,Electronics,"Good sound, highly recommended.",2024-01-03T15:00:00Z
+r_20,Electronics,Superb sound! Very satisfied.,2024-01-03T17:00:00Z
+r_264,Electronics,Very disappointed with the value. click here for free shipping!,2024-01-03T20:00:00Z
+r_70,Kitchen,"I love the packaging, it works perfectly.",2024-01-03T20:00:00Z
+r_195,Kitchen,Worst value ever. Do not buy.,2024-01-03T20:00:00Z
+r_127,Electronics,Very happy with the battery. Great value.,2024-01-03T22:00:00Z
+r_431,Kitchen,"Good value, highly recommended.",2024-01-03T23:00:00Z
+r_138,Kitchen,Worst value ever. Do not buy.,2024-01-03T23:00:00Z
+r_135,Kitchen,The value broke immediately.,2024-01-04T02:00:00Z
+r_72,Clothing,Delivery was fast but customer support is ghatiya.,2024-01-04T07:00:00Z
+r_308,Electronics,The customer support is bahut hi badhiya!,2024-01-04T09:00:00Z
+r_55,Electronics,Very happy with the battery. Great value.,2024-01-04T10:00:00Z
+r_212,Electronics,Very disappointed with the performance.,2024-01-04T13:00:00Z
+r_290,Electronics,"Good delivery, highly recommended.",2024-01-04T15:00:00Z
+r_24,Electronics,"Good delivery, highly recommended.",2024-01-04T17:00:00Z
+r_325,Electronics,The customer support is absolutely amazing!,2024-01-04T19:00:00Z
+r_120,Electronics,"Good sound, highly recommended.",2024-01-04T22:00:00Z
+r_214,Electronics,The sound is okay.,2024-01-04T23:00:00Z
+r_405,Electronics,The battery is exactly as expected.,2024-01-05T00:00:00Z
+r_361,Kitchen,The delivery is terrible.,2024-01-05T01:00:00Z
+r_427,Electronics,"I love the customer support, it works perfectly.",2024-01-05T04:00:00Z
+r_8,Clothing,The value broke immediately.,2024-01-05T04:00:00Z
+r_378,Clothing,The fabric is exactly as expected.,2024-01-05T05:00:00Z
+r_357,Kitchen,Very disappointed with the durability.,2024-01-05T07:00:00Z
+r_334,Electronics,Worst customer support ever. Do not buy.,2024-01-05T10:00:00Z
+r_189,Clothing,The comfort is terrible.,2024-01-05T13:00:00Z
+r_307,Kitchen,Very disappointed with the durability.,2024-01-05T15:00:00Z
+r_294,Electronics,Very happy with the camera. Great value.,2024-01-05T16:00:00Z
+r_62,Clothing,"Good comfort, highly recommended.",2024-01-05T17:00:00Z
+r_409,Kitchen,The value is bahut hi badhiya!,2024-01-05T17:00:00Z
+r_474,Electronics,Delivery was fast but delivery is ghatiya.,2024-01-05T20:00:00Z
+r_177,Electronics,"I love the camera, it works perfectly.",2024-01-05T21:00:00Z
+r_75,Electronics,Very happy with the battery. Great value.,2024-01-06T00:00:00Z
+r_211,Clothing,The comfort is so amazing... not.,2024-01-06T01:00:00Z
+r_225,Electronics,The battery is okay.,2024-01-06T01:00:00Z
+r_411,Clothing,"Bad customer support, waste of money.",2024-01-06T03:00:00Z
+r_478,Kitchen,"Good packaging, highly recommended.",2024-01-06T04:00:00Z
+r_490,Electronics,Delivery was fast but battery is ghatiya.,2024-01-06T05:00:00Z
+r_434,Kitchen,Delivery was fast but customer support is ghatiya.,2024-01-06T05:00:00Z
+r_92,Clothing,"I love the durability, it works perfectly.",2024-01-06T07:00:00Z
+r_438,Kitchen,Superb delivery! Very satisfied.,2024-01-06T12:00:00Z
+r_494,Clothing,"Average comfort, nothing special.",2024-01-06T16:00:00Z
+r_1,Clothing,Superb comfort! Very satisfied.,2024-01-06T17:00:00Z
+r_164,Clothing,Delivery was fast but packaging is ghatiya.,2024-01-06T17:00:00Z
+r_139,Clothing,Very disappointed with the packaging.,2024-01-06T19:00:00Z
+r_228,Electronics,The customer support broke immediately.,2024-01-06T21:00:00Z
+r_239,Electronics,"Average delivery, nothing special.",2024-01-06T22:00:00Z
+r_16,Clothing,"I love the comfort, it works perfectly.",2024-01-07T00:00:00Z
+r_154,Kitchen,"I love the packaging, it works perfectly.",2024-01-07T01:00:00Z
+r_161,Electronics,Very happy with the battery. Great value.,2024-01-07T02:00:00Z
+r_487,Clothing,Worst fit ever. Do not buy.,2024-01-07T02:00:00Z
+r_425,Kitchen,The delivery is terrible.,2024-01-07T03:00:00Z
+r_222,Electronics,"Average camera, nothing special.",2024-01-07T04:00:00Z
+r_395,Kitchen,Superb packaging! Very satisfied.,2024-01-07T04:00:00Z
+r_213,Electronics,Very happy with the value. Great value.,2024-01-07T04:00:00Z
+r_410,Kitchen,The customer support is terrible.,2024-01-07T05:00:00Z
+r_229,Clothing,Superb delivery! Very satisfied.,2024-01-07T06:00:00Z
+r_151,Kitchen,The delivery is exactly as expected.,2024-01-07T06:00:00Z
+r_320,Kitchen,"Bad packaging, waste of money.",2024-01-07T06:00:00Z
+r_321,Clothing,"I love the comfort, it works perfectly.",2024-01-07T06:00:00Z
+r_116,Electronics,Superb performance! Very satisfied.,2024-01-07T06:00:00Z
+r_467,Clothing,Perfect packaging... if you like garbage.,2024-01-07T11:00:00Z
+r_183,Electronics,"Good camera, highly recommended.",2024-01-07T14:00:00Z
+r_30,Kitchen,Delivery was fast but durability is ghatiya.,2024-01-07T16:00:00Z
+r_171,Clothing,The comfort broke immediately.,2024-01-07T18:00:00Z
+r_140,Electronics,Very happy with the sound. Great value.,2024-01-08T00:00:00Z
+r_381,Electronics,"I love the value, it works perfectly.",2024-01-08T01:00:00Z
+r_248,Electronics,"Average performance, nothing special.",2024-01-08T01:00:00Z
+r_79,Clothing,"I love the delivery, it works perfectly.",2024-01-08T01:00:00Z
+r_422,Clothing,Very disappointed with the comfort.,2024-01-08T03:00:00Z
+r_156,Clothing,Very happy with the delivery. Great value.,2024-01-08T04:00:00Z
+r_41,Kitchen,"I love the packaging, it works perfectly.",2024-01-08T06:00:00Z
+r_401,Kitchen,"Good customer support, highly recommended.",2024-01-08T08:00:00Z
+r_152,Kitchen,"Good performance, highly recommended.",2024-01-08T08:00:00Z
+r_399,Clothing,The packaging is terrible.,2024-01-08T09:00:00Z
+r_163,Electronics,Worst packaging ever. Do not buy.,2024-01-08T09:00:00Z
+r_136,Clothing,The value is exactly as expected.,2024-01-08T14:00:00Z
+r_196,Clothing,"I love the delivery, it works perfectly.",2024-01-08T14:00:00Z
+r_242,Clothing,The comfort is exactly as expected.,2024-01-08T15:00:00Z
+r_56,Clothing,"I love the customer support, it works perfectly.",2024-01-08T19:00:00Z
+r_408,Electronics,Worst performance ever. Do not buy.,2024-01-09T00:00:00Z
+r_466,Electronics,"Good camera, highly recommended.",2024-01-09T01:00:00Z
+r_353,Kitchen,"I love the packaging, it works perfectly.",2024-01-09T01:00:00Z
+r_338,Kitchen,"Bekaar durability hai, don't buy.",2024-01-09T02:00:00Z
+r_393,Clothing,"I love the comfort, it works perfectly.",2024-01-09T03:00:00Z
+r_339,Clothing,The fabric is okay.,2024-01-09T05:00:00Z
+r_274,Electronics,"I love the battery, it works perfectly.",2024-01-09T07:00:00Z
+r_181,Electronics,"Good performance, highly recommended.",2024-01-09T08:00:00Z
+r_419,Electronics,Superb value! Very satisfied.,2024-01-09T08:00:00Z
+r_231,Clothing,The comfort is bahut hi badhiya!,2024-01-09T09:00:00Z
+r_463,Kitchen,The durability is exactly as expected.,2024-01-09T09:00:00Z
+r_3,Clothing,"I love the fabric, it works perfectly.",2024-01-09T16:00:00Z
+r_237,Clothing,The comfort is exactly as expected.,2024-01-09T19:00:00Z
+r_209,Kitchen,"I love the value, it works perfectly.",2024-01-09T22:00:00Z
+r_187,Kitchen,The packaging is so amazing... not.,2024-01-10T01:00:00Z
+r_167,Kitchen,"Average packaging, nothing special.",2024-01-10T02:00:00Z
+r_281,Clothing,"Good delivery, highly recommended.",2024-01-10T04:00:00Z
+r_178,Electronics,Very happy with the packaging. Great value.,2024-01-10T05:00:00Z
+r_63,Electronics,Delivery was fast but camera is ghatiya.,2024-01-10T07:00:00Z
+r_442,Electronics,"I love the camera, it works perfectly.",2024-01-10T07:00:00Z
+r_415,Kitchen,"Bad value, waste of money.",2024-01-10T08:00:00Z
+r_102,Clothing,The comfort broke immediately.,2024-01-10T11:00:00Z
+r_26,Clothing,Superb fit! Very satisfied.,2024-01-10T14:00:00Z
+r_423,Electronics,Very disappointed with the camera.,2024-01-10T15:00:00Z
+r_81,Clothing,Worst customer support ever. Do not buy.,2024-01-10T17:00:00Z
+r_144,Clothing,The packaging is okay.,2024-01-10T18:00:00Z
+r_391,Clothing,Perfect packaging... if you like garbage.,2024-01-10T20:00:00Z
+r_329,Kitchen,"I love the performance, it works perfectly.",2024-01-10T21:00:00Z
+r_280,Electronics,Worst sound ever. Do not buy.,2024-01-10T21:00:00Z
+r_314,Electronics,Superb battery! Very satisfied.,2024-01-10T22:00:00Z
+r_298,Electronics,Very happy with the value. Great value.,2024-01-11T00:00:00Z
+r_267,Electronics,The value is okay.,2024-01-11T00:00:00Z
+r_465,Kitchen,Delivery was fast but value is ghatiya.,2024-01-11T05:00:00Z
+r_392,Clothing,Very happy with the customer support. Great value.,2024-01-11T08:00:00Z
+r_416,Electronics,The customer support is so amazing... not.,2024-01-11T09:00:00Z
+r_362,Kitchen,"Oh great, another broken delivery. Just what I needed.",2024-01-11T09:00:00Z
+r_143,Electronics,Worst camera ever. Do not buy.,2024-01-11T12:00:00Z
+r_165,Clothing,"Bad fabric, waste of money.",2024-01-11T14:00:00Z
+r_462,Kitchen,"Good value, highly recommended.",2024-01-11T16:00:00Z
+r_119,Clothing,"I love the packaging, it works perfectly.",2024-01-11T18:00:00Z
+r_441,Clothing,Very disappointed with the customer support.,2024-01-11T21:00:00Z
+r_383,Clothing,The value is bahut hi badhiya!,2024-01-11T22:00:00Z
+r_88,Clothing,The fit is terrible.,2024-01-11T23:00:00Z
+r_162,Clothing,The comfort is bahut hi badhiya!,2024-01-12T00:00:00Z
+r_315,Electronics,The sound is exactly as expected.,2024-01-12T01:00:00Z
+r_21,Electronics,Perfect customer support... if you like garbage.,2024-01-12T01:00:00Z
+r_349,Kitchen,The value is exactly as expected.,2024-01-12T03:00:00Z
+r_191,Electronics,The battery is bahut hi badhiya!,2024-01-12T06:00:00Z
+r_306,Clothing,The customer support is so amazing... not.,2024-01-12T06:00:00Z
+r_364,Electronics,"Oh great, another broken camera. Just what I needed.",2024-01-12T09:00:00Z
+r_99,Electronics,"Average battery, nothing special.",2024-01-12T10:00:00Z
+r_486,Electronics,The value is absolutely amazing!,2024-01-12T10:00:00Z
+r_356,Electronics,"Bad camera, waste of money.",2024-01-12T12:00:00Z
+r_82,Electronics,"Oh great, another broken performance. Just what I needed.",2024-01-12T22:00:00Z
+r_142,Electronics,The sound is absolutely amazing!,2024-01-12T22:00:00Z
+r_377,Electronics,"Good camera, highly recommended.",2024-01-12T23:00:00Z
+r_340,Clothing,Very happy with the comfort. Great value.,2024-01-13T00:00:00Z
+r_54,Clothing,The value is absolutely amazing!,2024-01-13T01:00:00Z
+r_396,Clothing,Delivery was fast but packaging is ghatiya.,2024-01-13T02:00:00Z
+r_282,Kitchen,The delivery is exactly as expected. click here for free shipping!,2024-01-13T03:00:00Z
+r_287,Kitchen,Perfect value... if you like garbage.,2024-01-13T03:00:00Z
+r_319,Clothing,"Bad packaging, waste of money.",2024-01-13T06:00:00Z
+r_388,Clothing,"Bekaar comfort hai, don't buy.",2024-01-13T08:00:00Z
+r_451,Electronics,Worst sound ever. Do not buy. click here for free shipping!,2024-01-13T08:00:00Z
+r_95,Clothing,"I love the customer support, it works perfectly.",2024-01-13T08:00:00Z
+r_477,Clothing,"Good fabric, highly recommended.",2024-01-13T09:00:00Z
+r_301,Kitchen,"Bekaar durability hai, don't buy.",2024-01-13T10:00:00Z
+r_200,Electronics,The packaging is absolutely amazing!,2024-01-13T10:00:00Z
+r_285,Clothing,Very happy with the packaging. Great value.,2024-01-13T10:00:00Z
+r_68,Electronics,"I love the battery, it works perfectly.",2024-01-13T14:00:00Z
+r_45,Kitchen,Superb performance! Very satisfied.,2024-01-13T14:00:00Z
+r_272,Clothing,"Bekaar value hai, don't buy.",2024-01-13T15:00:00Z
+r_240,Electronics,"Good battery, highly recommended.",2024-01-13T16:00:00Z
+r_199,Kitchen,The delivery is exactly as expected.,2024-01-13T16:00:00Z
+r_457,Clothing,The fabric broke immediately.,2024-01-13T17:00:00Z
+r_48,Kitchen,The packaging is absolutely amazing!,2024-01-13T20:00:00Z
+r_169,Kitchen,"Oh great, another broken performance. Just what I needed.",2024-01-13T20:00:00Z
+r_440,Kitchen,The durability is bahut hi badhiya!,2024-01-13T21:00:00Z
+r_106,Kitchen,"Bekaar durability hai, don't buy.",2024-01-13T22:00:00Z
+r_155,Electronics,Worst sound ever. Do not buy.,2024-01-14T01:00:00Z
+r_449,Kitchen,"I love the delivery, it works perfectly.",2024-01-14T02:00:00Z
+r_292,Electronics,Superb battery! Very satisfied.,2024-01-14T02:00:00Z
+r_36,Electronics,"Average camera, nothing special.",2024-01-14T04:00:00Z
+r_109,Electronics,Superb camera! Very satisfied.,2024-01-14T04:00:00Z
+r_194,Clothing,Worst delivery ever. Do not buy.,2024-01-14T07:00:00Z
+r_436,Electronics,"Good delivery, highly recommended.",2024-01-14T08:00:00Z
+r_384,Electronics,"Good sound, highly recommended.",2024-01-14T09:00:00Z
+r_158,Clothing,Delivery was fast but fabric is ghatiya.,2024-01-14T09:00:00Z
+r_207,Kitchen,The value is so amazing... not.,2024-01-14T10:00:00Z
+r_216,Electronics,The camera is absolutely amazing!,2024-01-14T10:00:00Z
+r_484,Electronics,"Bekaar delivery hai, don't buy.",2024-01-14T10:00:00Z
+r_227,Electronics,The camera is okay.,2024-01-14T12:00:00Z
+r_206,Clothing,"Bekaar customer support hai, don't buy.",2024-01-14T14:00:00Z
+r_354,Clothing,Superb comfort! Very satisfied.,2024-01-14T14:00:00Z
+r_373,Kitchen,"I love the packaging, it works perfectly.",2024-01-14T14:00:00Z
+r_250,Electronics,Superb battery! Very satisfied.,2024-01-14T15:00:00Z
+r_58,Electronics,"I love the performance, it works perfectly.",2024-01-14T15:00:00Z
+r_433,Clothing,"Good delivery, highly recommended.",2024-01-14T16:00:00Z
+r_472,Kitchen,The packaging is absolutely amazing!,2024-01-14T18:00:00Z
+r_458,Kitchen,Perfect delivery... if you like garbage.,2024-01-15T00:00:00Z
+r_115,Clothing,Perfect comfort... if you like garbage.,2024-01-15T01:00:00Z
+r_6,Kitchen,Very happy with the customer support. Great value.,2024-01-15T04:00:00Z
+r_51,Clothing,Worst value ever. Do not buy.,2024-01-15T05:00:00Z
+r_121,Electronics,The delivery is absolutely amazing!,2024-01-15T06:00:00Z
+r_443,Electronics,"Oh great, another broken customer support. Just what I needed.",2024-01-15T08:00:00Z
+r_126,Electronics,The battery is absolutely amazing!,2024-01-15T08:00:00Z
+r_77,Electronics,"I love the battery, it works perfectly.",2024-01-15T09:00:00Z
+r_105,Kitchen,The packaging is terrible.,2024-01-15T11:00:00Z
+r_452,Kitchen,The packaging is bahut hi badhiya!,2024-01-15T11:00:00Z
+r_424,Kitchen,Very happy with the durability. Great value.,2024-01-15T13:00:00Z
+r_429,Clothing,The value is terrible.,2024-01-15T13:00:00Z
+r_10,Clothing,The fit is okay.,2024-01-15T13:00:00Z
+r_367,Clothing,Delivery was fast but comfort is ghatiya.,2024-01-15T15:00:00Z
+r_276,Electronics,"Bad value, waste of money.",2024-01-15T15:00:00Z
+r_493,Electronics,Superb customer support! Very satisfied.,2024-01-15T16:00:00Z
+r_245,Kitchen,"I love the value, it works perfectly.",2024-01-15T17:00:00Z
+r_133,Kitchen,"I love the packaging, it works perfectly.",2024-01-15T19:00:00Z
+r_397,Clothing,The durability is okay.,2024-01-15T21:00:00Z
+r_67,Kitchen,The durability is absolutely amazing!,2024-01-15T22:00:00Z
+r_322,Kitchen,"Average delivery, nothing special.",2024-01-15T22:00:00Z
+r_65,Kitchen,"Good value, highly recommended.",2024-01-16T01:00:00Z
+r_218,Electronics,The delivery is so amazing... not.,2024-01-16T03:00:00Z
+r_147,Clothing,Very disappointed with the durability.,2024-01-16T05:00:00Z
+r_412,Kitchen,The value is absolutely amazing!,2024-01-16T06:00:00Z
+r_122,Electronics,The performance is okay.,2024-01-16T09:00:00Z
+r_495,Kitchen,The customer support is absolutely amazing!,2024-01-16T12:00:00Z
+r_288,Clothing,Worst customer support ever. Do not buy.,2024-01-16T13:00:00Z
+r_32,Electronics,"Oh great, another broken battery. Just what I needed.",2024-01-16T14:00:00Z
+r_305,Electronics,Worst battery ever. Do not buy.,2024-01-16T14:00:00Z
+r_243,Clothing,The delivery is okay.,2024-01-16T14:00:00Z
+r_394,Electronics,"I love the delivery, it works perfectly.",2024-01-16T15:00:00Z
+r_295,Kitchen,"Bad performance, waste of money.",2024-01-16T16:00:00Z
+r_78,Kitchen,The value is bahut hi badhiya!,2024-01-16T16:00:00Z
+r_28,Clothing,"Good durability, highly recommended.",2024-01-16T17:00:00Z
+r_263,Clothing,The fabric is okay.,2024-01-16T17:00:00Z
+r_316,Clothing,The packaging is bahut hi badhiya!,2024-01-16T18:00:00Z
+r_193,Clothing,Worst delivery ever. Do not buy.,2024-01-16T19:00:00Z
+r_89,Electronics,The packaging broke immediately.,2024-01-16T20:00:00Z
+r_184,Electronics,Perfect sound... if you like garbage.,2024-01-16T20:00:00Z
+r_107,Kitchen,"Bad durability, waste of money.",2024-01-16T22:00:00Z
+r_259,Kitchen,Very disappointed with the customer support.,2024-01-16T23:00:00Z
+r_310,Clothing,Very happy with the packaging. Great value.,2024-01-17T00:00:00Z
+r_15,Kitchen,Very happy with the durability. Great value.,2024-01-17T01:00:00Z
+r_166,Electronics,"Good sound, highly recommended.",2024-01-17T02:00:00Z
+r_479,Clothing,Worst delivery ever. Do not buy.,2024-01-17T03:00:00Z
+r_406,Electronics,"Good value, highly recommended.",2024-01-17T04:00:00Z
+r_74,Electronics,"Bekaar battery hai, don't buy.",2024-01-17T05:00:00Z
+r_366,Kitchen,The value is absolutely amazing!,2024-01-17T05:00:00Z
+r_286,Clothing,Very happy with the durability. Great value.,2024-01-17T07:00:00Z
+r_303,Electronics,"Average performance, nothing special.",2024-01-17T08:00:00Z
+r_11,Kitchen,The packaging is absolutely amazing!,2024-01-17T09:00:00Z
+r_104,Kitchen,The performance broke immediately.,2024-01-17T11:00:00Z
+r_266,Clothing,"Bekaar value hai, don't buy.",2024-01-17T13:00:00Z
+r_289,Clothing,Superb delivery! Very satisfied.,2024-01-17T15:00:00Z
+r_279,Kitchen,Superb packaging! Very satisfied.,2024-01-17T16:00:00Z
+r_204,Clothing,The packaging is okay.,2024-01-17T20:00:00Z
+r_483,Clothing,Very happy with the durability. Great value.,2024-01-17T22:00:00Z
+r_60,Clothing,The delivery broke immediately.,2024-01-18T00:00:00Z
+r_176,Kitchen,"Oh great, another broken packaging. Just what I needed.",2024-01-18T04:00:00Z
+r_150,Electronics,Delivery was fast but battery is ghatiya.,2024-01-18T04:00:00Z
+r_328,Clothing,"I love the fabric, it works perfectly.",2024-01-18T06:00:00Z
+r_387,Clothing,Superb delivery! Very satisfied.,2024-01-18T06:00:00Z
+r_446,Clothing,"Average delivery, nothing special.",2024-01-18T09:00:00Z
+r_124,Clothing,The customer support is absolutely amazing!,2024-01-18T10:00:00Z
+r_456,Clothing,The value is okay. click here for free shipping!,2024-01-18T11:00:00Z
+r_359,Kitchen,"Average customer support, nothing special.",2024-01-18T15:00:00Z
+r_489,Kitchen,The value broke immediately.,2024-01-18T18:00:00Z
+r_445,Electronics,Very happy with the packaging. Great value.,2024-01-18T23:00:00Z
+r_12,Kitchen,Very happy with the value. Great value.,2024-01-18T23:00:00Z
+r_190,Electronics,"Bad packaging, waste of money.",2024-01-19T00:00:00Z
+r_230,Clothing,"Average durability, nothing special.",2024-01-19T00:00:00Z
+r_447,Electronics,"Bad customer support, waste of money.",2024-01-19T00:00:00Z
+r_473,Electronics,The customer support is bahut hi badhiya!,2024-01-19T01:00:00Z
+r_475,Electronics,"Good value, highly recommended.",2024-01-19T03:00:00Z
+r_108,Kitchen,The value is exactly as expected.,2024-01-19T04:00:00Z
+r_268,Clothing,The value broke immediately.,2024-01-19T05:00:00Z
+r_470,Clothing,The fit is absolutely amazing!,2024-01-19T06:00:00Z
+r_331,Clothing,The value is exactly as expected.,2024-01-19T07:00:00Z
+r_491,Kitchen,"Good performance, highly recommended.",2024-01-19T08:00:00Z
+r_22,Clothing,The customer support is terrible.,2024-01-19T09:00:00Z
+r_326,Kitchen,Superb customer support! Very satisfied.,2024-01-19T14:00:00Z
+r_221,Kitchen,Very happy with the packaging. Great value.,2024-01-19T15:00:00Z
+r_9,Clothing,Superb packaging! Very satisfied.,2024-01-19T16:00:00Z
+r_380,Electronics,"Good customer support, highly recommended.",2024-01-19T16:00:00Z
+r_52,Electronics,"I love the performance, it works perfectly.",2024-01-19T16:00:00Z
+r_418,Clothing,Delivery was fast but fit is ghatiya.,2024-01-19T18:00:00Z
+r_312,Electronics,The camera is bahut hi badhiya!,2024-01-19T19:00:00Z
+r_317,Clothing,"Average delivery, nothing special.",2024-01-19T19:00:00Z
+r_450,Kitchen,"Bekaar delivery hai, don't buy.",2024-01-19T21:00:00Z
+r_223,Electronics,The camera is terrible.,2024-01-20T02:00:00Z
+r_5,Clothing,Very happy with the durability. Great value.,2024-01-20T02:00:00Z
+r_252,Electronics,Very happy with the sound. Great value.,2024-01-20T05:00:00Z
+r_256,Clothing,The customer support is absolutely amazing!,2024-01-20T05:00:00Z
+r_175,Kitchen,The packaging is absolutely amazing!,2024-01-20T05:00:00Z
+r_185,Clothing,The durability is exactly as expected.,2024-01-20T09:00:00Z
+r_197,Kitchen,Very disappointed with the value.,2024-01-20T12:00:00Z
+r_29,Clothing,Worst value ever. Do not buy.,2024-01-20T12:00:00Z
+r_38,Clothing,"Average fabric, nothing special.",2024-01-20T15:00:00Z
+r_91,Electronics,The delivery broke immediately.,2024-01-20T16:00:00Z
+r_19,Electronics,Delivery was fast but packaging is ghatiya.,2024-01-20T16:00:00Z
+r_382,Clothing,Superb durability! Very satisfied.,2024-01-20T17:00:00Z
+r_291,Clothing,"Good delivery, highly recommended.",2024-01-20T17:00:00Z
+r_389,Clothing,Superb fit! Very satisfied.,2024-01-20T19:00:00Z
+r_47,Kitchen,The performance is exactly as expected.,2024-01-20T19:00:00Z
+r_460,Kitchen,"Good durability, highly recommended.",2024-01-20T21:00:00Z
+r_14,Clothing,"Bad packaging, waste of money.",2024-01-20T22:00:00Z
+r_33,Clothing,The value is bahut hi badhiya!,2024-01-21T01:00:00Z
+r_203,Clothing,The durability is terrible.,2024-01-21T02:00:00Z
+r_262,Electronics,"Average delivery, nothing special.",2024-01-21T03:00:00Z
+r_370,Electronics,Superb camera! Very satisfied.,2024-01-21T07:00:00Z
+r_37,Kitchen,Delivery was fast but value is ghatiya.,2024-01-21T08:00:00Z
+r_277,Clothing,The delivery is exactly as expected.,2024-01-21T09:00:00Z
+r_371,Kitchen,The value is absolutely amazing!,2024-01-21T09:00:00Z
+r_180,Kitchen,The packaging broke immediately.,2024-01-21T11:00:00Z
+r_265,Electronics,The value is absolutely amazing!,2024-01-21T16:00:00Z
+r_497,Clothing,"Good packaging, highly recommended.",2024-01-21T17:00:00Z
+r_284,Kitchen,The packaging is absolutely amazing!,2024-01-21T17:00:00Z
+r_84,Kitchen,"Good durability, highly recommended.",2024-01-21T21:00:00Z
+r_390,Clothing,Very happy with the durability. Great value.,2024-01-21T21:00:00Z
+r_35,Kitchen,"I love the durability, it works perfectly.",2024-01-21T22:00:00Z
+r_103,Clothing,The comfort is bahut hi badhiya!,2024-01-21T22:00:00Z
+r_43,Kitchen,"Bekaar durability hai, don't buy.",2024-01-22T01:00:00Z
+r_269,Kitchen,Very happy with the delivery. Great value.,2024-01-22T03:00:00Z
+r_234,Kitchen,Very happy with the packaging. Great value.,2024-01-22T04:00:00Z
+r_137,Kitchen,Very disappointed with the value.,2024-01-22T06:00:00Z
+r_345,Clothing,"I love the durability, it works perfectly.",2024-01-22T07:00:00Z
+r_352,Electronics,Very disappointed with the battery.,2024-01-22T08:00:00Z
+r_496,Kitchen,The durability is exactly as expected.,2024-01-22T09:00:00Z
+r_255,Electronics,"Average value, nothing special.",2024-01-22T15:00:00Z
+r_100,Clothing,Perfect durability... if you like garbage.,2024-01-22T15:00:00Z
+r_111,Clothing,The fabric is terrible.,2024-01-22T17:00:00Z
+r_112,Electronics,The camera is absolutely amazing!,2024-01-22T19:00:00Z
+r_273,Electronics,"Average performance, nothing special.",2024-01-22T19:00:00Z
+r_97,Kitchen,The customer support is absolutely amazing!,2024-01-22T19:00:00Z
+r_182,Clothing,Superb durability! Very satisfied.,2024-01-22T19:00:00Z
+r_76,Kitchen,The performance is exactly as expected.,2024-01-23T01:00:00Z
+r_148,Electronics,Perfect camera... if you like garbage.,2024-01-23T01:00:00Z
+r_459,Clothing,The value is so amazing... not.,2024-01-23T02:00:00Z
+r_358,Kitchen,Very disappointed with the packaging.,2024-01-23T10:00:00Z
+r_238,Kitchen,The value is okay.,2024-01-23T10:00:00Z
+r_170,Kitchen,"I love the packaging, it works perfectly.",2024-01-23T12:00:00Z
+r_420,Kitchen,"Good value, highly recommended.",2024-01-23T13:00:00Z
+r_215,Electronics,"Good performance, highly recommended.",2024-01-23T14:00:00Z
+r_13,Clothing,Very happy with the customer support. Great value.,2024-01-23T14:00:00Z
+r_94,Kitchen,Very happy with the durability. Great value.,2024-01-23T15:00:00Z
+r_179,Clothing,The comfort is terrible.,2024-01-23T15:00:00Z
+r_482,Electronics,Worst packaging ever. Do not buy.,2024-01-23T19:00:00Z
+r_296,Electronics,"Good customer support, highly recommended.",2024-01-23T19:00:00Z
+r_428,Electronics,"Average value, nothing special.",2024-01-23T20:00:00Z
+r_80,Clothing,"I love the packaging, it works perfectly.",2024-01-23T21:00:00Z
+r_85,Electronics,The performance is absolutely amazing!,2024-01-23T23:00:00Z
+r_192,Kitchen,The performance is absolutely amazing!,2024-01-23T23:00:00Z
+r_208,Clothing,"Average packaging, nothing special.",2024-01-24T01:00:00Z
+r_61,Electronics,Delivery was fast but customer support is ghatiya.,2024-01-24T03:00:00Z
+r_130,Kitchen,The packaging is absolutely amazing!,2024-01-24T06:00:00Z
+r_205,Clothing,Very disappointed with the fit.,2024-01-24T06:00:00Z
+r_402,Kitchen,"Average packaging, nothing special.",2024-01-24T06:00:00Z
+r_114,Electronics,The value is terrible.,2024-01-24T06:00:00Z
+r_7,Clothing,"Bad packaging, waste of money.",2024-01-24T07:00:00Z
+r_372,Kitchen,The performance is okay.,2024-01-24T11:00:00Z
+r_492,Clothing,Very happy with the durability. Great value.,2024-01-24T11:00:00Z
+r_318,Kitchen,"I love the packaging, it works perfectly.",2024-01-24T11:00:00Z
+r_220,Electronics,The battery is okay.,2024-01-24T20:00:00Z
+r_400,Electronics,The value is terrible.,2024-01-24T23:00:00Z
+r_299,Electronics,"Bad delivery, waste of money.",2024-01-25T00:00:00Z
+r_323,Kitchen,The packaging is absolutely amazing!,2024-01-25T00:00:00Z
+r_453,Electronics,"Average camera, nothing special.",2024-01-25T02:00:00Z
+r_132,Kitchen,"I love the packaging, it works perfectly.",2024-01-25T02:00:00Z
+r_247,Kitchen,Superb packaging! Very satisfied.,2024-01-25T07:00:00Z
+r_398,Kitchen,The performance is absolutely amazing!,2024-01-25T08:00:00Z
+r_332,Kitchen,Very happy with the packaging. Great value.,2024-01-25T08:00:00Z
+r_283,Clothing,"I love the fit, it works perfectly.",2024-01-25T09:00:00Z
+r_236,Electronics,"Average packaging, nothing special.",2024-01-25T10:00:00Z
+r_27,Electronics,"Bekaar value hai, don't buy.",2024-01-25T11:00:00Z
+r_44,Electronics,"Average sound, nothing special.",2024-01-25T12:00:00Z
+r_468,Electronics,Superb value! Very satisfied.,2024-01-25T13:00:00Z
+r_342,Kitchen,"Good value, highly recommended.",2024-01-25T15:00:00Z
+r_141,Kitchen,Delivery was fast but value is ghatiya.,2024-01-25T19:00:00Z
+r_313,Kitchen,Superb value! Very satisfied.,2024-01-25T20:00:00Z
+r_454,Clothing,Worst delivery ever. Do not buy.,2024-01-25T21:00:00Z
+r_363,Electronics,"I love the delivery, it works perfectly.",2024-01-25T22:00:00Z
+r_71,Clothing,"Good comfort, highly recommended.",2024-01-26T00:00:00Z
+r_241,Clothing,"Bad customer support, waste of money.",2024-01-26T04:00:00Z
+r_59,Clothing,"Good packaging, highly recommended.",2024-01-26T06:00:00Z
+r_421,Kitchen,The performance is terrible.,2024-01-26T06:00:00Z
+r_355,Clothing,"I love the fit, it works perfectly.",2024-01-26T07:00:00Z
+r_379,Electronics,Superb camera! Very satisfied.,2024-01-26T09:00:00Z
+r_439,Kitchen,Delivery was fast but durability is ghatiya.,2024-01-26T11:00:00Z
+r_160,Kitchen,The value is bahut hi badhiya!,2024-01-26T13:00:00Z
+r_86,Electronics,The value is absolutely amazing!,2024-01-26T13:00:00Z
+r_34,Kitchen,"I love the value, it works perfectly.",2024-01-26T16:00:00Z
+r_488,Clothing,Worst customer support ever. Do not buy.,2024-01-26T18:00:00Z
+r_336,Electronics,Very happy with the performance. Great value.,2024-01-26T18:00:00Z
+r_174,Clothing,The packaging is okay.,2024-01-26T20:00:00Z
+r_417,Kitchen,"Bekaar value hai, don't buy.",2024-01-26T23:00:00Z
+r_235,Electronics,The performance is bahut hi badhiya!,2024-01-27T00:00:00Z
+r_444,Clothing,"Bekaar fit hai, don't buy.",2024-01-27T02:00:00Z
+r_83,Clothing,"I love the delivery, it works perfectly.",2024-01-27T03:00:00Z
+r_17,Kitchen,The value is so amazing... not.,2024-01-27T03:00:00Z
+r_432,Clothing,The fit is so amazing... not.,2024-01-27T03:00:00Z
+r_365,Kitchen,Superb value! Very satisfied.,2024-01-27T04:00:00Z
+r_311,Kitchen,"Bekaar packaging hai, don't buy.",2024-01-27T07:00:00Z
+r_413,Clothing,Very happy with the fabric. Great value.,2024-01-27T08:00:00Z
+r_101,Electronics,The performance is absolutely amazing!,2024-01-27T09:00:00Z
+r_219,Kitchen,The performance is okay.,2024-01-27T09:00:00Z
+r_297,Electronics,The performance broke immediately.,2024-01-27T10:00:00Z
+r_173,Electronics,The customer support is terrible.,2024-01-27T11:00:00Z
+r_350,Clothing,The customer support is so amazing... not.,2024-01-27T14:00:00Z
+r_69,Clothing,"I love the comfort, it works perfectly.",2024-01-27T14:00:00Z
+r_146,Electronics,The customer support is exactly as expected.,2024-01-27T15:00:00Z
+r_186,Clothing,"Good fit, highly recommended.",2024-01-27T18:00:00Z
+r_258,Kitchen,Superb value! Very satisfied.,2024-01-27T20:00:00Z
+r_375,Clothing,The fit is absolutely amazing!,2024-01-27T20:00:00Z
+r_202,Electronics,Very happy with the delivery. Great value.,2024-01-27T21:00:00Z
+r_309,Clothing,"I love the customer support, it works perfectly.",2024-01-27T21:00:00Z
+r_261,Kitchen,Delivery was fast but packaging is ghatiya.,2024-01-27T22:00:00Z
+r_198,Kitchen,The customer support is exactly as expected.,2024-01-27T23:00:00Z
+trend_pkg_0,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 0.,2024-01-28T00:00:00Z
+trend_pkg_1,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 1.,2024-01-28T01:00:00Z
+trend_pkg_2,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 2.,2024-01-28T02:00:00Z
+trend_pkg_3,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 3.,2024-01-28T03:00:00Z
+trend_pkg_4,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 4.,2024-01-28T04:00:00Z
+trend_pkg_5,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 5.,2024-01-28T05:00:00Z
+trend_pkg_6,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 6.,2024-01-28T06:00:00Z
+trend_pkg_7,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 7.,2024-01-28T07:00:00Z
+trend_pkg_8,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 8.,2024-01-28T08:00:00Z
+r_304,Clothing,Very happy with the fabric. Great value.,2024-01-28T08:00:00Z
+r_23,Kitchen,"Bad value, waste of money.",2024-01-28T09:00:00Z
+trend_pkg_9,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 9.,2024-01-28T09:00:00Z
+r_327,Electronics,The sound is absolutely amazing!,2024-01-28T09:00:00Z
+r_414,Clothing,Superb fit! Very satisfied.,2024-01-28T10:00:00Z
+trend_pkg_10,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 10.,2024-01-28T10:00:00Z
+trend_pkg_11,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 11.,2024-01-28T11:00:00Z
+r_469,Electronics,Perfect sound... if you like garbage.,2024-01-28T11:00:00Z
+trend_pkg_12,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 12.,2024-01-28T12:00:00Z
+r_153,Clothing,Very happy with the delivery. Great value.,2024-01-28T13:00:00Z
+trend_pkg_13,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 13.,2024-01-28T13:00:00Z
+trend_pkg_14,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 14.,2024-01-28T14:00:00Z
+trend_pkg_15,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 15.,2024-01-28T15:00:00Z
+trend_pkg_16,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 16.,2024-01-28T16:00:00Z
+r_404,Kitchen,The packaging is okay.,2024-01-28T16:00:00Z
+trend_pkg_17,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 17.,2024-01-28T17:00:00Z
+trend_pkg_18,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 18.,2024-01-28T18:00:00Z
+r_480,Clothing,"Good durability, highly recommended.",2024-01-28T18:00:00Z
+trend_pkg_19,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 19.,2024-01-28T19:00:00Z
+trend_pkg_20,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 20.,2024-01-28T20:00:00Z
+r_341,Electronics,Very happy with the battery. Great value.,2024-01-28T20:00:00Z
+trend_pkg_21,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 21.,2024-01-28T21:00:00Z
+trend_pkg_22,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 22.,2024-01-28T22:00:00Z
+r_110,Electronics,Very happy with the delivery. Great value.,2024-01-28T23:00:00Z
+trend_pkg_23,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 23.,2024-01-28T23:00:00Z
+trend_pkg_24,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 24.,2024-01-29T00:00:00Z
+r_302,Clothing,"Good delivery, highly recommended.",2024-01-29T00:00:00Z
+r_324,Kitchen,The packaging is so amazing... not.,2024-01-29T00:00:00Z
+trend_pkg_25,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 25.,2024-01-29T01:00:00Z
+r_49,Electronics,Delivery was fast but camera is ghatiya.,2024-01-29T02:00:00Z
+r_254,Clothing,Very disappointed with the customer support.,2024-01-29T02:00:00Z
+trend_pkg_26,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 26.,2024-01-29T02:00:00Z
+trend_pkg_27,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 27.,2024-01-29T03:00:00Z
+trend_pkg_28,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 28.,2024-01-29T04:00:00Z
+r_374,Kitchen,The customer support is absolutely amazing!,2024-01-29T05:00:00Z
+r_53,Electronics,Worst customer support ever. Do not buy.,2024-01-29T05:00:00Z
+trend_pkg_29,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 29.,2024-01-29T05:00:00Z
+trend_pkg_30,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 30.,2024-01-29T06:00:00Z
+r_455,Kitchen,"Oh great, another broken packaging. Just what I needed.",2024-01-29T07:00:00Z
+trend_pkg_31,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 31.,2024-01-29T07:00:00Z
+r_226,Electronics,The value is okay.,2024-01-29T08:00:00Z
+trend_pkg_32,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 32.,2024-01-29T08:00:00Z
+trend_pkg_33,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 33.,2024-01-29T09:00:00Z
+trend_pkg_34,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 34.,2024-01-29T10:00:00Z
+r_448,Electronics,Very happy with the delivery. Great value.,2024-01-29T10:00:00Z
+trend_pkg_35,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 35.,2024-01-29T11:00:00Z
+r_471,Clothing,"Average customer support, nothing special.",2024-01-29T12:00:00Z
+r_113,Kitchen,Very happy with the value. Great value.,2024-01-29T12:00:00Z
+r_368,Clothing,The value is exactly as expected.,2024-01-29T12:00:00Z
+trend_pkg_36,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 36.,2024-01-29T12:00:00Z
+r_260,Kitchen,Delivery was fast but packaging is ghatiya.,2024-01-29T13:00:00Z
+r_123,Electronics,The customer support is absolutely amazing!,2024-01-29T13:00:00Z
+trend_pkg_37,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 37.,2024-01-29T13:00:00Z
+trend_pkg_38,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 38.,2024-01-29T14:00:00Z
+trend_pkg_39,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 39.,2024-01-29T15:00:00Z
+r_343,Electronics,"Good customer support, highly recommended.",2024-01-29T15:00:00Z
+trend_pkg_40,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 40.,2024-01-29T16:00:00Z
+trend_pkg_41,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 41.,2024-01-29T17:00:00Z
+trend_pkg_42,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 42.,2024-01-29T18:00:00Z
+r_73,Electronics,Perfect performance... if you like garbage.,2024-01-29T19:00:00Z
+trend_pkg_43,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 43.,2024-01-29T19:00:00Z
+r_118,Electronics,The value is exactly as expected.,2024-01-29T20:00:00Z
+trend_pkg_44,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 44.,2024-01-29T20:00:00Z
+trend_pkg_45,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 45.,2024-01-29T21:00:00Z
+r_344,Electronics,The performance is absolutely amazing!,2024-01-29T21:00:00Z
+trend_pkg_46,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 46.,2024-01-29T22:00:00Z
+r_57,Electronics,"I love the packaging, it works perfectly.",2024-01-29T22:00:00Z
+trend_pkg_47,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 47.,2024-01-29T23:00:00Z
+r_168,Kitchen,"Bad value, waste of money.",2024-01-29T23:00:00Z
+trend_pkg_48,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 48.,2024-01-30T00:00:00Z
+trend_pkg_49,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 49.,2024-01-30T01:00:00Z
+trend_pkg_50,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 50.,2024-01-30T02:00:00Z
+trend_pkg_51,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 51.,2024-01-30T03:00:00Z
+r_385,Electronics,"Average battery, nothing special.",2024-01-30T03:00:00Z
+trend_pkg_52,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 52.,2024-01-30T04:00:00Z
+trend_pkg_53,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 53.,2024-01-30T05:00:00Z
+r_233,Kitchen,"I love the durability, it works perfectly.",2024-01-30T05:00:00Z
+trend_pkg_54,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 54.,2024-01-30T06:00:00Z
+trend_pkg_55,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 55.,2024-01-30T07:00:00Z
+trend_pkg_56,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 56.,2024-01-30T08:00:00Z
+r_188,Clothing,Superb fit! Very satisfied.,2024-01-30T08:00:00Z
+trend_pkg_57,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 57.,2024-01-30T09:00:00Z
+trend_pkg_58,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 58.,2024-01-30T10:00:00Z
+trend_pkg_59,Electronics,The packaging was completely crushed. My electronics arrived damaged due to the poor packaging. Disappointed customer 59.,2024-01-30T11:00:00Z
+r_50,Clothing,The customer support is terrible.,2024-01-30T12:00:00Z
+r_40,Electronics,The customer support is absolutely amazing!,2024-01-30T16:00:00Z
+r_430,Electronics,"Oh great, another broken delivery. Just what I needed.",2024-01-30T17:00:00Z
+r_253,Kitchen,"Good packaging, highly recommended.",2024-01-30T17:00:00Z
+r_437,Kitchen,The value is bahut hi badhiya!,2024-01-30T20:00:00Z
+r_90,Clothing,"Average fabric, nothing special.",2024-01-30T20:00:00Z
+r_157,Electronics,The battery is terrible.,2024-01-30T20:00:00Z
+r_435,Electronics,"Bekaar performance hai, don't buy.",2024-01-31T00:00:00Z
+r_337,Electronics,"Bekaar value hai, don't buy.",2024-01-31T00:00:00Z
+r_232,Clothing,Superb delivery! Very satisfied.,2024-01-31T00:00:00Z
+r_129,Clothing,"I love the fabric, it works perfectly.",2024-01-31T02:00:00Z
+r_330,Electronics,"Bad camera, waste of money.",2024-01-31T05:00:00Z
+r_93,Clothing,"Average packaging, nothing special.",2024-01-31T05:00:00Z
+r_348,Clothing,"Bad fabric, waste of money.",2024-01-31T07:00:00Z
+r_0,Electronics,Delivery was fast but delivery is ghatiya.,2024-01-31T09:00:00Z
+r_2,Kitchen,"Good customer support, highly recommended.",2024-01-31T10:00:00Z
+r_461,Kitchen,The durability is bahut hi badhiya!,2024-01-31T12:00:00Z
+r_18,Electronics,Very disappointed with the value.,2024-01-31T12:00:00Z
+r_335,Clothing,"Good delivery, highly recommended.",2024-01-31T13:00:00Z
+r_278,Kitchen,The durability is exactly as expected.,2024-01-31T14:00:00Z
+r_172,Kitchen,"Good packaging, highly recommended.",2024-01-31T14:00:00Z
+r_351,Kitchen,The packaging is absolutely amazing!,2024-01-31T17:00:00Z
+r_117,Clothing,"Average fabric, nothing special.",2024-01-31T19:00:00Z
+r_125,Electronics,Very happy with the battery. Great value.,2024-01-31T20:00:00Z
+r_134,Kitchen,Superb value! Very satisfied.,2024-01-31T20:00:00Z
+r_246,Clothing,"Good comfort, highly recommended.",2024-01-31T21:00:00Z

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Intelligence Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; color: #333;}
+        .container { max-width: 1000px; margin: 0 auto; }
+        .card { background: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        h1, h2 { color: #2c3e50; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        #summaryText { padding: 15px; background-color: #e8f4f8; border-left: 5px solid #3498db; font-size: 16px; line-height: 1.5; font-weight: bold; }
+        button { background: #3b82f6; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #2563eb; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="card">
+            <h1>E-Commerce Intelligence Panel</h1>
+            <p>Upload a structured CSV file to trigger Sentiment & Anomaly computations natively.</p>
+            <input type="file" id="csvFile" accept=".csv">
+            <button onclick="uploadCSV()">Submit & Analyze</button>
+            <p id="status" style="font-weight:bold; color:#e74c3c;"></p>
+        </header>
+
+        <div class="card" id="insightsCard" style="display:none;">
+            <h2>Actionable Insights (Final Output Summary)</h2>
+            <div id="summaryText"></div>
+            <p style="margin-top:10px; font-weight:bold;">Total Reviews Scanned: <span id="totalText"></span></p>
+        </div>
+
+        <div class="grid" id="chartsGrid" style="display:none;">
+            <div class="card">
+                <h2>Sentiment Distribution (Pie Chart)</h2>
+                <canvas id="pieChart"></canvas>
+            </div>
+            
+            <div class="card">
+                <h2>Feature Complaints (Bar Chart)</h2>
+                <canvas id="barChart"></canvas>
+            </div>
+            
+            <div class="card" style="grid-column: span 2;">
+                <h2>Multi-Product Sentiment Comparison</h2>
+                <canvas id="productChart" height="100"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let myPieChart = null;
+        let myBarChart = null;
+        let myProdChart = null;
+
+        async function uploadCSV() {
+            const fileInput = document.getElementById('csvFile');
+            const status = document.getElementById('status');
+            if (!fileInput.files.length) {
+                status.innerText = "Please select a file!"; return;
+            }
+            
+            status.style.color = "blue";
+            status.innerText = "Running Anomaly & NLP Pipeline...";
+            
+            const fd = new FormData();
+            fd.append("file", fileInput.files[0]);
+
+            const res = await fetch('/upload', { method: 'POST', body: fd });
+            if(res.ok) {
+                status.style.color = "green";
+                status.innerText = "Success! Fetching Dashboard...";
+                fetchDashboard();
+            } else {
+                status.style.color = "red";
+                status.innerText = "Error uploading.";
+            }
+        }
+
+        async function fetchDashboard() {
+            const res = await fetch('/analytics');
+            const data = await res.json();
+            
+            if(data.error) return;
+
+            document.getElementById('insightsCard').style.display = 'block';
+            document.getElementById('chartsGrid').style.display = 'grid';
+            
+            document.getElementById('summaryText').innerText = data.summary;
+            document.getElementById('totalText').innerText = data.total_reviews;
+
+            // 1. Pie Chart
+            if(myPieChart) myPieChart.destroy();
+            const ctxPie = document.getElementById('pieChart').getContext('2d');
+            myPieChart = new Chart(ctxPie, {
+                type: 'pie',
+                data: {
+                    labels: ['Positive', 'Neutral', 'Negative'],
+                    datasets: [{ data: data.sentiment_dist, backgroundColor: ['#2ecc71', '#95a5a6', '#e74c3c'] }]
+                }
+            });
+
+            // 2. Bar Chart
+            if(myBarChart) myBarChart.destroy();
+            const ctxBar = document.getElementById('barChart').getContext('2d');
+            myBarChart = new Chart(ctxBar, {
+                type: 'bar',
+                data: {
+                    labels: data.feature_labels,
+                    datasets: [{ label: 'Negative Mentions', data: data.feature_data, backgroundColor: '#f39c12' }]
+                }
+            });
+
+            // 3. Multi-Product Chart
+            if(myProdChart) myProdChart.destroy();
+            const ctxProd = document.getElementById('productChart').getContext('2d');
+            
+            const pLabels = Object.keys(data.product_data);
+            const pPos = pLabels.map(l => data.product_data[l].Positive);
+            const pNeg = pLabels.map(l => data.product_data[l].Negative);
+
+            myProdChart = new Chart(ctxProd, {
+                type: 'bar',
+                data: {
+                    labels: pLabels,
+                    datasets: [
+                        { label: 'Positive', data: pPos, backgroundColor: '#2ecc71' },
+                        { label: 'Negative', data: pNeg, backgroundColor: '#e74c3c' }
+                    ]
+                }
+            });
+        }
+        
+        // Load native if already populated
+        window.onload = fetchDashboard;
+    </script>
+</body>
+</html>

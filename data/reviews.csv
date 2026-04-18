@@ -1,0 +1,281 @@
+review_id,product_name,category,review_text,rating,timestamp,is_sarcastic_seeded
+rev_0000,FreshBites Bar,Grocery,HEALTHY. NICE PACKAGING,5,2026-03-09T22:19:05.152523,False
+rev_0001,FreshBites Bar,Grocery,Unhealthy,1,2026-02-21T22:19:05.152523,False
+rev_0002,ComfyFit T-Shirt,Apparel,Soft fabric. very durable 😊,5,2026-03-11T22:19:05.152523,False
+rev_0003,FreshBites Bar,Grocery,Unhealthy. disgusting,1,2026-01-21T22:19:05.152523,False
+rev_0004,FreshBites Bar,Grocery,Well packed. fresh 😊,5,2026-01-09T22:19:05.152523,False
+rev_0005,BoomBuds X1,Electronics,Crisp and clear. long battery life,5,2026-02-04T22:19:05.152523,False
+rev_0006,ComfyFit T-Shirt,Apparel,Damaged packaging. wrong size,1,2026-03-12T22:19:05.152523,False
+rev_0007,ComfyFit T-Shirt,Apparel,True to size. secure box,5,2026-03-07T22:19:05.152523,False
+rev_0008,FreshBites Bar,Grocery,Great flavor,5,2026-03-16T22:19:05.152523,False
+rev_0009,FreshBites Bar,Grocery,Great flavor. secure box,5,2026-03-23T22:19:05.152523,False
+rev_0010,BoomBuds X1,Electronics,Lasts all day. very comfortable,5,2026-03-13T22:19:05.152523,False
+rev_0011,BoomBuds X1,Electronics,bhaut secure box. long battery life,5,2026-01-19T22:19:05.152523,False
+rev_0012,ComfyFit T-Shirt,Apparel,Nice packaging. perfect fit,5,2026-03-02T22:19:05.153524,False
+rev_0013,BoomBuds X1,Electronics,Very comfortable,5,2026-02-04T22:19:05.153524,False
+rev_0014,BoomBuds X1,Electronics,Uncomfortable Also packaging was damaged.,1,2026-01-11T22:19:05.153524,False
+rev_0015,FreshBites Bar,Grocery,Good expiry...,5,2026-02-22T22:19:05.153524,False
+rev_0016,ComfyFit T-Shirt,Apparel,Nice packaging,5,2026-04-10T22:19:05.153524,False
+rev_0017,BoomBuds X1,Electronics,Secure box,5,2026-01-26T22:19:05.153524,False
+rev_0018,BoomBuds X1,Electronics,bhaut very comfortable,5,2026-03-15T22:19:05.153524,False
+rev_0019,BoomBuds X1,Electronics,Too tight. muffled audio 😊 Also packaging was damaged.,1,2026-04-15T22:19:05.153524,False
+rev_0020,BoomBuds X1,Electronics,Nice packaging,5,2026-01-23T22:19:05.153524,False
+rev_0021,ComfyFit T-Shirt,Apparel,Perfect fit. soft fabric,5,2026-02-07T22:19:05.153524,False
+rev_0022,BoomBuds X1,Electronics,POOR PACKING. BATTERY DIES FAST Also packaging was damaged.,1,2026-01-27T22:19:05.153524,False
+rev_0023,FreshBites Bar,Grocery,Stale. bad taste,1,2026-02-25T22:19:05.153524,False
+rev_0024,ComfyFit T-Shirt,Apparel,STILL LIKE NEW. SOFT FABRIC,5,2026-01-13T22:19:05.153524,False
+rev_0025,FreshBites Bar,Grocery,Poor packing,1,2026-03-25T22:19:05.153524,False
+rev_0026,BoomBuds X1,Electronics,MUFFLED AUDIO,1,2026-03-08T22:19:05.153524,False
+rev_0027,FreshBites Bar,Grocery,Okay nutrition,3,2026-02-06T22:19:05.153524,False
+rev_0028,BoomBuds X1,Electronics,Lasts all day,5,2026-03-07T22:19:05.154530,False
+rev_0029,ComfyFit T-Shirt,Apparel,Secure box,5,2026-02-19T22:19:05.154530,False
+rev_0030,BoomBuds X1,Electronics,bhaut nice packaging. lasts all day,5,2026-03-10T22:19:05.154530,False
+rev_0031,FreshBites Bar,Grocery,Nice packaging. delicious,5,2026-01-09T22:19:05.154530,False
+rev_0032,ComfyFit T-Shirt,Apparel,Soft fabric. well packed,5,2026-03-11T22:19:05.154530,False
+rev_0033,BoomBuds X1,Electronics,Muffled audio. box crushed...,1,2026-03-17T22:19:05.154530,False
+rev_0034,BoomBuds X1,Electronics,"OH GREAT, BATTERY DIES FAST. AND KEEPS CUTTING Also packaging was damaged.",1,2026-02-23T22:19:05.154530,True
+rev_0035,FreshBites Bar,Grocery,Good ingredients. delicious...,5,2026-01-13T22:19:05.154530,False
+rev_0036,ComfyFit T-Shirt,Apparel,Very durable. secure box,5,2026-04-14T22:19:05.154530,False
+rev_0037,FreshBites Bar,Grocery,Okay freshness,3,2026-01-14T22:19:05.154530,False
+rev_0038,ComfyFit T-Shirt,Apparel,High quality cloth,5,2026-02-17T22:19:05.154530,False
+rev_0039,ComfyFit T-Shirt,Apparel,Perfect fit,5,2026-01-10T22:19:05.154530,False
+rev_0040,FreshBites Bar,Grocery,Okay taste. okay nutrition,3,2026-03-26T22:19:05.154530,False
+rev_0041,BoomBuds X1,Electronics,Soft material,5,2026-03-09T22:19:05.154530,False
+rev_0042,FreshBites Bar,Grocery,Nice packaging. delicious,5,2026-03-26T22:19:05.154530,False
+rev_0043,FreshBites Bar,Grocery,Delicious. good ingredients,5,2026-03-06T22:19:05.154530,False
+rev_0044,FreshBites Bar,Grocery,Great flavor. fresh,5,2026-04-03T22:19:05.155520,False
+rev_0045,BoomBuds X1,Electronics,Soft material,5,2026-02-02T22:19:05.155520,False
+rev_0046,ComfyFit T-Shirt,Apparel,Soft fabric,5,2026-04-11T22:19:05.155520,False
+rev_0047,FreshBites Bar,Grocery,bhaut expired. disgusting,1,2026-01-26T22:19:05.155520,False
+rev_0048,BoomBuds X1,Electronics,Soft material...,5,2026-02-24T22:19:05.155520,False
+rev_0049,ComfyFit T-Shirt,Apparel,Okay durability. okay fit,3,2026-03-16T22:19:05.155520,False
+rev_0050,ComfyFit T-Shirt,Apparel,SOFT FABRIC,5,2026-01-06T22:19:05.155520,False
+rev_0051,FreshBites Bar,Grocery,bhaut okay freshness. okay nutrition,3,2026-02-04T22:19:05.155520,False
+rev_0052,ComfyFit T-Shirt,Apparel,Soft fabric. very durable,5,2026-01-07T22:19:05.155520,False
+rev_0053,FreshBites Bar,Grocery,Delicious...,5,2026-01-10T22:19:05.155520,False
+rev_0054,ComfyFit T-Shirt,Apparel,Okay durability. okay packaging,3,2026-02-20T22:19:05.155520,False
+rev_0055,BoomBuds X1,Electronics,Awesome audio. secure box,5,2026-01-31T22:19:05.155520,False
+rev_0056,FreshBites Bar,Grocery,Delicious. gud expiry,5,2026-02-11T22:19:05.155520,False
+rev_0057,FreshBites Bar,Grocery,Okay freshness. okay nutrition,3,2026-01-08T22:19:05.155520,False
+rev_0058,BoomBuds X1,Electronics,Long battery life. crisp and clear,5,2026-03-12T22:19:05.155520,False
+rev_0059,ComfyFit T-Shirt,Apparel,Nice packaging. very durable,5,2026-03-17T22:19:05.155520,False
+rev_0060,FreshBites Bar,Grocery,bhaut unhealthy,1,2026-02-19T22:19:05.155520,False
+rev_0061,FreshBites Bar,Grocery,DELICIOUS,5,2026-01-22T22:19:05.156523,False
+rev_0062,ComfyFit T-Shirt,Apparel,Soft fabric,5,2026-01-09T22:19:05.156523,False
+rev_0063,BoomBuds X1,Electronics,Okay comfort,3,2026-02-01T22:19:05.156523,False
+rev_0064,BoomBuds X1,Electronics,Awesome audio,5,2026-03-03T22:19:05.156523,False
+rev_0065,FreshBites Bar,Grocery,Nice packaging 😊,5,2026-01-10T22:19:05.156523,False
+rev_0066,FreshBites Bar,Grocery,"Oh great, okay taste.  😊",3,2026-01-28T22:19:05.156523,True
+rev_0067,ComfyFit T-Shirt,Apparel,Still like new,5,2026-03-15T22:19:05.156523,False
+rev_0068,FreshBites Bar,Grocery,Well packed. good expiry,5,2026-03-05T22:19:05.156523,False
+rev_0069,ComfyFit T-Shirt,Apparel,Secure box. still like new,5,2026-03-18T22:19:05.156523,False
+rev_0070,BoomBuds X1,Electronics,Secure box. charges fast,5,2026-04-12T22:19:05.156523,False
+rev_0071,FreshBites Bar,Grocery,Healthy. well packed,5,2026-04-13T22:19:05.156523,False
+rev_0072,ComfyFit T-Shirt,Apparel,Nice packaging...,5,2026-04-03T22:19:05.156523,False
+rev_0073,BoomBuds X1,Electronics,Soft material. lasts all day,5,2026-03-12T22:19:05.156523,False
+rev_0074,BoomBuds X1,Electronics,Well packed,5,2026-03-10T22:19:05.156523,False
+rev_0075,BoomBuds X1,Electronics,Well packed,5,2026-02-06T22:19:05.156523,False
+rev_0076,BoomBuds X1,Electronics,Okay sound,3,2026-02-25T22:19:05.156523,False
+rev_0077,ComfyFit T-Shirt,Apparel,Very durable...,5,2026-01-15T22:19:05.156523,False
+rev_0078,ComfyFit T-Shirt,Apparel,High quality cloth,5,2026-01-22T22:19:05.157785,False
+rev_0079,ComfyFit T-Shirt,Apparel,"Oh great, very durable. ",5,2026-02-07T22:19:05.157785,True
+rev_0080,ComfyFit T-Shirt,Apparel,True to size,5,2026-03-28T22:19:05.157785,False
+rev_0081,BoomBuds X1,Electronics,Lasts all day,5,2026-03-12T22:19:05.157785,False
+rev_0082,BoomBuds X1,Electronics,Keeps cutting. battery dies fast,1,2026-02-24T22:19:05.157785,False
+rev_0083,ComfyFit T-Shirt,Apparel,Soft fabric. very durable,5,2026-02-14T22:19:05.157785,False
+rev_0084,BoomBuds X1,Electronics,Charges fast. awesome audio 😊,5,2026-03-27T22:19:05.157785,False
+rev_0085,BoomBuds X1,Electronics,Okay battery,3,2026-02-06T22:19:05.157785,False
+rev_0086,FreshBites Bar,Grocery,Well packed. great flavor,5,2026-03-02T22:19:05.157785,False
+rev_0087,ComfyFit T-Shirt,Apparel,Perfect fit. soft fabric,5,2026-01-20T22:19:05.157785,False
+rev_0088,FreshBites Bar,Grocery,Bad taste. box crushed,1,2026-02-12T22:19:05.157785,False
+rev_0089,ComfyFit T-Shirt,Apparel,High quality cloth,5,2026-03-09T22:19:05.157785,False
+rev_0090,ComfyFit T-Shirt,Apparel,"Oh great, well packed.  😊",5,2026-04-09T22:19:05.157785,True
+rev_0091,BoomBuds X1,Electronics,"Oh great, charges fast. And nice packaging",5,2026-03-28T22:19:05.157785,True
+rev_0092,FreshBites Bar,Grocery,Nice packaging,5,2026-03-26T22:19:05.157785,False
+rev_0093,BoomBuds X1,Electronics,Nice packaging. charges fast,5,2026-03-11T22:19:05.157785,False
+rev_0094,BoomBuds X1,Electronics,Nice packaging. very comfortable,5,2026-03-28T22:19:05.157785,False
+rev_0095,ComfyFit T-Shirt,Apparel,Okay fit,3,2026-03-14T22:19:05.158794,False
+rev_0096,ComfyFit T-Shirt,Apparel,Nice packaging,5,2026-03-26T22:19:05.158794,False
+rev_0097,BoomBuds X1,Electronics,"Oh great, very comfortable. And charges fast",5,2026-01-10T22:19:05.158794,True
+rev_0098,BoomBuds X1,Electronics,Battery dies fast Also packaging was damaged.,1,2026-02-02T22:19:05.158794,False
+rev_0099,FreshBites Bar,Grocery,Unhealthy. box crushed,1,2026-03-10T22:19:05.158794,False
+rev_0100,BoomBuds X1,Electronics,Secure box. awesome audio,5,2026-02-12T22:19:05.158794,False
+rev_0101,ComfyFit T-Shirt,Apparel,Okay fit. okay packaging,3,2026-02-22T22:19:05.158794,False
+rev_0102,BoomBuds X1,Electronics,VERY COMFORTABLE,5,2026-03-24T22:19:05.158794,False
+rev_0103,FreshBites Bar,Grocery,Nice packaging,5,2026-03-06T22:19:05.158794,False
+rev_0104,FreshBites Bar,Grocery,Box crushed. bad taste,1,2026-01-29T22:19:05.158794,False
+rev_0105,ComfyFit T-Shirt,Apparel,Soft fabric,5,2026-02-28T22:19:05.158794,False
+rev_0106,FreshBites Bar,Grocery,"Oh great, okay nutrition. ",3,2026-02-04T22:19:05.159800,True
+rev_0107,ComfyFit T-Shirt,Apparel,bhaut poor packing,1,2026-02-13T22:19:05.159800,False
+rev_0108,BoomBuds X1,Electronics,Uncomfortable Also packaging was damaged.,1,2026-04-08T22:19:05.159800,False
+rev_0109,FreshBites Bar,Grocery,Fresh,5,2026-04-05T22:19:05.159800,False
+rev_0110,BoomBuds X1,Electronics,Nice packaging,5,2026-01-25T22:19:05.159800,False
+rev_0111,ComfyFit T-Shirt,Apparel,Tears easily,1,2026-04-01T22:19:05.159800,False
+rev_0112,FreshBites Bar,Grocery,Great flavor. well packed...,5,2026-03-05T22:19:05.159800,False
+rev_0113,BoomBuds X1,Electronics,Okay battery,3,2026-01-31T22:19:05.159800,False
+rev_0114,FreshBites Bar,Grocery,Well packed. delicious,5,2026-01-11T22:19:05.159800,False
+rev_0115,BoomBuds X1,Electronics,"Oh great, crisp and clear. And lasts all day",5,2026-02-17T22:19:05.159800,True
+rev_0116,ComfyFit T-Shirt,Apparel,High quality cloth,5,2026-01-16T22:19:05.159800,False
+rev_0117,ComfyFit T-Shirt,Apparel,Nice packaging,5,2026-03-15T22:19:05.159800,False
+rev_0118,FreshBites Bar,Grocery,Nice packaging,5,2026-03-06T22:19:05.159800,False
+rev_0119,BoomBuds X1,Electronics,Secure box,5,2026-02-28T22:19:05.159800,False
+rev_0120,FreshBites Bar,Grocery,Bad taste. box crushed,1,2026-02-26T22:19:05.159800,False
+rev_0121,ComfyFit T-Shirt,Apparel,Secure box. soft fabric,5,2026-03-09T22:19:05.159800,False
+rev_0122,FreshBites Bar,Grocery,Well packed. delicious,5,2026-02-04T22:19:05.160798,False
+rev_0123,BoomBuds X1,Electronics,Box crushed. poor battery Also packaging was damaged.,1,2026-02-02T22:19:05.160798,False
+rev_0124,FreshBites Bar,Grocery,Bad taste. box crushed,1,2026-04-16T22:19:05.160798,False
+rev_0125,FreshBites Bar,Grocery,Okay nutrition,3,2026-03-06T22:19:05.160798,False
+rev_0126,BoomBuds X1,Electronics,Poor packing Also packaging was damaged.,1,2026-01-31T22:19:05.160798,False
+rev_0127,BoomBuds X1,Electronics,Won't charge. uncomfortable... Also packaging was damaged.,1,2026-03-08T22:19:05.160798,False
+rev_0128,FreshBites Bar,Grocery,Fresh,5,2026-01-11T22:19:05.160798,False
+rev_0129,ComfyFit T-Shirt,Apparel,SOFT FABRIC,5,2026-02-26T22:19:05.160798,False
+rev_0130,ComfyFit T-Shirt,Apparel,bhaut soft fabric,5,2026-04-13T22:19:05.160798,False
+rev_0131,FreshBites Bar,Grocery,Okay packaging,3,2026-01-20T22:19:05.160798,False
+rev_0132,FreshBites Bar,Grocery,Damaged packaging. unhealthy,1,2026-01-11T22:19:05.160798,False
+rev_0133,FreshBites Bar,Grocery,Good ingredients,5,2026-04-15T22:19:05.160798,False
+rev_0134,ComfyFit T-Shirt,Apparel,Okay fit...,3,2026-01-13T22:19:05.160798,False
+rev_0135,BoomBuds X1,Electronics,bhaut fits perfectly,5,2026-04-16T22:19:05.160798,False
+rev_0136,BoomBuds X1,Electronics,Awesome audio,5,2026-02-08T22:19:05.160798,False
+rev_0137,ComfyFit T-Shirt,Apparel,Very durable,5,2026-01-17T22:19:05.160798,False
+rev_0138,FreshBites Bar,Grocery,Secure box. good expiry,5,2026-01-30T22:19:05.160798,False
+rev_0139,FreshBites Bar,Grocery,Nice packaging,5,2026-03-29T22:19:05.161794,False
+rev_0140,FreshBites Bar,Grocery,Good ingredients. fresh,5,2026-01-11T22:19:05.161794,False
+rev_0141,BoomBuds X1,Electronics,OKAY COMFORT,3,2026-03-17T22:19:05.161794,False
+rev_0142,ComfyFit T-Shirt,Apparel,Still like new. nice packaging,5,2026-04-06T22:19:05.161794,False
+rev_0143,ComfyFit T-Shirt,Apparel,Too small. tears easily,1,2026-04-02T22:19:05.161794,False
+rev_0144,FreshBites Bar,Grocery,Bad taste,1,2026-03-04T22:19:05.161794,False
+rev_0145,FreshBites Bar,Grocery,Stale. disgusting,1,2026-02-28T22:19:05.161794,False
+rev_0146,ComfyFit T-Shirt,Apparel,Still like new,5,2026-03-18T22:19:05.161794,False
+rev_0147,BoomBuds X1,Electronics,Too tight,1,2026-01-29T22:19:05.161794,False
+rev_0148,BoomBuds X1,Electronics,Long battery life. soft material,5,2026-03-01T22:19:05.161794,False
+rev_0149,BoomBuds X1,Electronics,"Oh great, awesome audio. ",5,2026-03-09T22:19:05.161794,True
+rev_0150,BoomBuds X1,Electronics,Nice packaging. lasts all day,5,2026-04-01T22:19:05.161794,False
+rev_0151,ComfyFit T-Shirt,Apparel,Damaged packaging. poor quality,1,2026-01-11T22:19:05.161794,False
+rev_0152,ComfyFit T-Shirt,Apparel,Soft fabric. very durable,5,2026-03-27T22:19:05.161794,False
+rev_0153,FreshBites Bar,Grocery,Good ingredients,5,2026-03-13T22:19:05.161794,False
+rev_0154,ComfyFit T-Shirt,Apparel,Soft fabric. well packed...,5,2026-03-06T22:19:05.161794,False
+rev_0155,ComfyFit T-Shirt,Apparel,Well packed. high quality cloth,5,2026-03-10T22:19:05.161794,False
+rev_0156,ComfyFit T-Shirt,Apparel,High quality cloth,5,2026-03-06T22:19:05.161794,False
+rev_0157,ComfyFit T-Shirt,Apparel,"Oh great, nice packaging. And still like new",5,2026-01-16T22:19:05.161794,True
+rev_0158,ComfyFit T-Shirt,Apparel,Poor packing. poor quality,1,2026-02-14T22:19:05.162789,False
+rev_0159,BoomBuds X1,Electronics,Battery dies fast. terrible sound,1,2026-03-22T22:19:05.162789,False
+rev_0160,FreshBites Bar,Grocery,Delicious. healthy,5,2026-02-15T22:19:05.162789,False
+rev_0161,FreshBites Bar,Grocery,Secure box. fresh 😊,5,2026-03-22T22:19:05.162789,False
+rev_0162,BoomBuds X1,Electronics,Charges fast. crisp and clear,5,2026-02-15T22:19:05.162789,False
+rev_0163,BoomBuds X1,Electronics,Secure box,5,2026-04-10T22:19:05.162789,False
+rev_0164,FreshBites Bar,Grocery,Stale,1,2026-02-01T22:19:05.162789,False
+rev_0165,FreshBites Bar,Grocery,Delicious. secure box,5,2026-03-08T22:19:05.162789,False
+rev_0166,ComfyFit T-Shirt,Apparel,bhaut perfect fit,5,2026-03-05T22:19:05.162789,False
+rev_0167,ComfyFit T-Shirt,Apparel,bhaut well packed. high quality cloth,5,2026-04-06T22:19:05.162789,False
+rev_0168,BoomBuds X1,Electronics,Damaged packaging,1,2026-02-20T22:19:05.162789,False
+rev_0169,ComfyFit T-Shirt,Apparel,Very durable,5,2026-03-03T22:19:05.162789,False
+rev_0170,BoomBuds X1,Electronics,Well packed. soft material,5,2026-03-13T22:19:05.162789,False
+rev_0171,ComfyFit T-Shirt,Apparel,Perfect fit,5,2026-03-09T22:19:05.162789,False
+rev_0172,BoomBuds X1,Electronics,"Oh great, very comfortable. ",5,2026-03-12T22:19:05.162789,True
+rev_0173,FreshBites Bar,Grocery,Box crushed,1,2026-03-09T22:19:05.162789,False
+rev_0174,BoomBuds X1,Electronics,Keeps cutting,1,2026-01-11T22:19:05.162789,False
+rev_0175,ComfyFit T-Shirt,Apparel,Very durable. secure box,5,2026-02-24T22:19:05.162789,False
+rev_0176,ComfyFit T-Shirt,Apparel,High quality cloth. true to size 😊,5,2026-03-05T22:19:05.162789,False
+rev_0177,FreshBites Bar,Grocery,"Oh great, well packed. ",5,2026-01-16T22:19:05.163786,True
+rev_0178,FreshBites Bar,Grocery,Healthy,5,2026-03-30T22:19:05.163786,False
+rev_0179,FreshBites Bar,Grocery,Bad taste...,1,2026-04-06T22:19:05.163786,False
+rev_0180,BoomBuds X1,Electronics,Secure box,5,2026-03-07T22:19:05.163786,False
+rev_0181,ComfyFit T-Shirt,Apparel,Very durable. high quality cloth,5,2026-01-25T22:19:05.163786,False
+rev_0182,FreshBites Bar,Grocery,Unhealthy,1,2026-04-16T22:19:05.163786,False
+rev_0183,BoomBuds X1,Electronics,Battery dies fast. poor packing Also packaging was damaged.,1,2026-01-26T22:19:05.163786,False
+rev_0184,FreshBites Bar,Grocery,Good ingredients. great flavor,5,2026-03-19T22:19:05.163786,False
+rev_0185,ComfyFit T-Shirt,Apparel,Soft fabric,5,2026-01-22T22:19:05.163786,False
+rev_0186,BoomBuds X1,Electronics,Crisp and clear. charges fast,5,2026-03-05T22:19:05.163786,False
+rev_0187,FreshBites Bar,Grocery,Stale...,1,2026-01-12T22:19:05.163786,False
+rev_0188,BoomBuds X1,Electronics,Lasts all day 😊,5,2026-03-30T22:19:05.163786,False
+rev_0189,BoomBuds X1,Electronics,Crisp and clear. lasts all day,5,2026-01-24T22:19:05.163786,False
+rev_0190,ComfyFit T-Shirt,Apparel,Still like new,5,2026-03-12T22:19:05.163786,False
+rev_0191,FreshBites Bar,Grocery,Bad taste. poor packing,1,2026-04-09T22:19:05.163786,False
+rev_0192,ComfyFit T-Shirt,Apparel,True to size,5,2026-02-13T22:19:05.163786,False
+rev_0193,FreshBites Bar,Grocery,Good ingredients. secure box,5,2026-02-06T22:19:05.163786,False
+rev_0194,FreshBites Bar,Grocery,Disgusting,1,2026-04-14T22:19:05.163786,False
+rev_0195,BoomBuds X1,Electronics,HURTS TO WEAR. KEEPS CUTTING,1,2026-01-14T22:19:05.163786,False
+rev_0196,BoomBuds X1,Electronics,Crisp and clear,5,2026-02-08T22:19:05.164787,False
+rev_0197,BoomBuds X1,Electronics,Terrible sound. won't charge 😊,1,2026-02-16T22:19:05.164787,False
+rev_0198,ComfyFit T-Shirt,Apparel,Still like new. high quality cloth,5,2026-02-15T22:19:05.164787,False
+rev_0199,FreshBites Bar,Grocery,Good ingredients. delicious,5,2026-03-12T22:19:05.164787,False
+rev_0200,BoomBuds X1,Electronics,bhaut too tight Also packaging was damaged.,1,2026-02-28T22:19:05.164787,False
+rev_0201,BoomBuds X1,Electronics,Great sound. secure box,5,2026-01-16T22:19:05.164787,False
+rev_0202,FreshBites Bar,Grocery,Nice packaging. great flavor,5,2026-02-22T22:19:05.164787,False
+rev_0203,FreshBites Bar,Grocery,Well packed,5,2026-04-11T22:19:05.164787,False
+rev_0204,FreshBites Bar,Grocery,Good expiry. good ingredients 😊,5,2026-03-30T22:19:05.164787,False
+rev_0205,ComfyFit T-Shirt,Apparel,Very durable,5,2026-03-29T22:19:05.164787,False
+rev_0206,FreshBites Bar,Grocery,Expired. disgusting,1,2026-03-14T22:19:05.164787,False
+rev_0207,FreshBites Bar,Grocery,bhaut bad taste,1,2026-04-13T22:19:05.164787,False
+rev_0208,FreshBites Bar,Grocery,Secure box,5,2026-04-12T22:19:05.164787,False
+rev_0209,BoomBuds X1,Electronics,Awesome audio. long battery life,5,2026-04-06T22:19:05.164787,False
+rev_0210,FreshBites Bar,Grocery,Fresh. well packed,5,2026-01-17T22:19:05.164787,False
+rev_0211,ComfyFit T-Shirt,Apparel,Too small,1,2026-04-11T22:19:05.164787,False
+rev_0212,ComfyFit T-Shirt,Apparel,Still like new 😊,5,2026-02-17T22:19:05.165791,False
+rev_0213,ComfyFit T-Shirt,Apparel,True to size. secure box,5,2026-04-07T22:19:05.165791,False
+rev_0214,FreshBites Bar,Grocery,Damaged packaging,1,2026-01-17T22:19:05.165791,False
+rev_0215,ComfyFit T-Shirt,Apparel,Wrong size...,1,2026-03-07T22:19:05.165791,False
+rev_0216,FreshBites Bar,Grocery,GOOD INGREDIENTS. GREAT FLAVOR,5,2026-01-18T22:19:05.165791,False
+rev_0217,FreshBites Bar,Grocery,GOOD INGREDIENTS. DELICIOUS,5,2026-02-08T22:19:05.165791,False
+rev_0218,FreshBites Bar,Grocery,Fresh,5,2026-02-10T22:19:05.165791,False
+rev_0219,FreshBites Bar,Grocery,Fresh. great flavor,5,2026-02-06T22:19:05.165791,False
+rev_0220,BoomBuds X1,Electronics,Lasts all day. great sound,5,2026-04-16T22:19:05.165791,False
+rev_0221,BoomBuds X1,Electronics,Poor battery. box crushed Also packaging was damaged.,1,2026-02-21T22:19:05.165791,False
+rev_0222,BoomBuds X1,Electronics,Okay packaging,3,2026-03-10T22:19:05.165791,False
+rev_0223,BoomBuds X1,Electronics,Fits perfectly. lasts all day,5,2026-03-12T22:19:05.165791,False
+rev_0224,ComfyFit T-Shirt,Apparel,Still like new. true to size,5,2026-03-18T22:19:05.165791,False
+rev_0225,ComfyFit T-Shirt,Apparel,Soft fabric...,5,2026-02-20T22:19:05.165791,False
+rev_0226,FreshBites Bar,Grocery,Nice packaging,5,2026-03-10T22:19:05.165791,False
+rev_0227,BoomBuds X1,Electronics,Fits perfectly. lasts all day,5,2026-01-20T22:19:05.165791,False
+rev_0228,FreshBites Bar,Grocery,Okay nutrition,3,2026-01-09T22:19:05.165791,False
+rev_0229,BoomBuds X1,Electronics,Very comfortable,5,2026-02-13T22:19:05.166860,False
+rev_0230,ComfyFit T-Shirt,Apparel,Soft fabric 😊,5,2026-04-14T22:19:05.166860,False
+rev_0231,BoomBuds X1,Electronics,Keeps cutting,1,2026-01-11T22:19:05.167001,False
+rev_0232,FreshBites Bar,Grocery,Delicious. good expiry,5,2026-01-11T22:19:05.167001,False
+rev_0233,BoomBuds X1,Electronics,Secure box. long battery life,5,2026-03-15T22:19:05.167001,False
+rev_0234,FreshBites Bar,Grocery,Great flavor. secure box,5,2026-01-10T22:19:05.167001,False
+rev_0235,ComfyFit T-Shirt,Apparel,Still like new...,5,2026-01-08T22:19:05.167001,False
+rev_0236,FreshBites Bar,Grocery,Healthy. well packed,5,2026-02-26T22:19:05.167001,False
+rev_0237,FreshBites Bar,Grocery,Good ingredients. delicious,5,2026-02-28T22:19:05.167001,False
+rev_0238,BoomBuds X1,Electronics,Fits perfectly. awesome audio,5,2026-02-09T22:19:05.167001,False
+rev_0239,BoomBuds X1,Electronics,Charges fast,5,2026-02-03T22:19:05.167001,False
+rev_0240,BoomBuds X1,Electronics,bhaut won't charge,1,2026-02-22T22:19:05.167001,False
+rev_0241,BoomBuds X1,Electronics,Nice packaging,5,2026-03-29T22:19:05.167001,False
+rev_0242,FreshBites Bar,Grocery,Expired,1,2026-01-06T22:19:05.167001,False
+rev_0243,FreshBites Bar,Grocery,Box crushed,1,2026-01-27T22:19:05.167001,False
+rev_0244,FreshBites Bar,Grocery,bhaut great flavor,5,2026-01-23T22:19:05.167001,False
+rev_0245,ComfyFit T-Shirt,Apparel,Okay fit. okay fabric,3,2026-03-30T22:19:05.167001,False
+rev_0246,ComfyFit T-Shirt,Apparel,Nice packaging. very durable,5,2026-02-26T22:19:05.167804,False
+rev_0247,BoomBuds X1,Electronics,Battery dies fast Also packaging was damaged.,1,2026-01-30T22:19:05.167804,False
+rev_0248,FreshBites Bar,Grocery,bhaut stale,1,2026-01-27T22:19:05.167804,False
+rev_0249,BoomBuds X1,Electronics,Charges fast. fits perfectly 😊,5,2026-03-01T22:19:05.167804,False
+rev_0250,BoomBuds X1,Electronics,Muffled audio,1,2026-02-24T22:19:05.167804,False
+rev_0251,FreshBites Bar,Grocery,Great flavor. secure box,5,2026-02-26T22:19:05.167804,False
+rev_0252,FreshBites Bar,Grocery,Fresh,5,2026-03-06T22:19:05.167804,False
+rev_0253,FreshBites Bar,Grocery,Expired,1,2026-03-30T22:19:05.167804,False
+rev_0254,ComfyFit T-Shirt,Apparel,TRUE TO SIZE. STILL LIKE NEW,5,2026-04-07T22:19:05.167804,False
+rev_0255,ComfyFit T-Shirt,Apparel,Perfect fit 😊,5,2026-03-28T22:19:05.167804,False
+rev_0256,FreshBites Bar,Grocery,Delicious. secure box,5,2026-02-16T22:19:05.167804,False
+rev_0257,FreshBites Bar,Grocery,Good ingredients. well packed,5,2026-01-24T22:19:05.167804,False
+rev_0258,ComfyFit T-Shirt,Apparel,Very durable,5,2026-01-22T22:19:05.167804,False
+rev_0259,ComfyFit T-Shirt,Apparel,Weird fit,1,2026-03-30T22:19:05.167804,False
+rev_0260,BoomBuds X1,Electronics,Awesome audio. nice packaging...,5,2026-01-19T22:19:05.167804,False
+rev_0261,ComfyFit T-Shirt,Apparel,SOFT FABRIC,5,2026-03-17T22:19:05.167804,False
+rev_0262,BoomBuds X1,Electronics,Keeps cutting. battery dies fast Also packaging was damaged.,1,2026-02-24T22:19:05.167804,False
+rev_0263,BoomBuds X1,Electronics,Charges fast,5,2026-01-13T22:19:05.167804,False
+rev_0264,ComfyFit T-Shirt,Apparel,Okay fit 😊,3,2026-02-21T22:19:05.167804,False
+rev_0265,FreshBites Bar,Grocery,Okay freshness,3,2026-03-26T22:19:05.167804,False
+rev_0266,FreshBites Bar,Grocery,Delicious. nice packaging 😊,5,2026-03-14T22:19:05.168801,False
+rev_0267,BoomBuds X1,Electronics,"Oh great, fits perfectly. And lasts all day",5,2026-01-20T22:19:05.168801,True
+rev_0268,ComfyFit T-Shirt,Apparel,Cheap fabric,1,2026-04-13T22:19:05.168801,False
+rev_0269,FreshBites Bar,Grocery,Damaged packaging. stale,1,2026-02-24T22:19:05.168801,False
+rev_0270,FreshBites Bar,Grocery,Great flavor. healthy 😊,5,2026-04-14T22:19:05.168801,False
+rev_0271,ComfyFit T-Shirt,Apparel,Well packed. perfect fit,5,2026-01-10T22:19:05.168801,False
+rev_0272,FreshBites Bar,Grocery,Good ingredients,5,2026-03-29T22:19:05.168801,False
+rev_0273,ComfyFit T-Shirt,Apparel,Perfect fit. nice packaging,5,2026-03-01T22:19:05.168801,False
+rev_0274,FreshBites Bar,Grocery,Healthy. well packed,5,2026-02-27T22:19:05.168801,False
+rev_0275,ComfyFit T-Shirt,Apparel,Perfect fit,5,2026-04-15T22:19:05.168801,False
+rev_0276,BoomBuds X1,Electronics,Secure box. soft material,5,2026-01-08T22:19:05.169327,False
+rev_0277,FreshBites Bar,Grocery,Good ingredients. delicious,5,2026-03-22T22:19:05.169348,False
+rev_0278,ComfyFit T-Shirt,Apparel,Too small,1,2026-03-14T22:19:05.169348,False
+rev_0279,BoomBuds X1,Electronics,Hurts to wear... Also packaging was damaged.,1,2026-03-27T22:19:05.169348,False

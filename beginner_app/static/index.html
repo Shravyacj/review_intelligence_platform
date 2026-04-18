@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Review Intelligence</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>E-Commerce Review Intelligence</h1>
+            <p>Upload a CSV file to analyze customer sentiment and basic trends.</p>
+        </header>
+
+        <section class="upload-section">
+            <input type="file" id="csvFileInput" accept=".csv">
+            <button id="uploadBtn" onclick="uploadData()">Upload & Analyze</button>
+            <p id="uploadStatus"></p>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Analysis Summary</h2>
+            <button id="refreshBtn" onclick="fetchAnalysis()">Refresh Dashboard</button>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Reviews</h3>
+                    <p id="totalReviews" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>% Positive</h3>
+                    <p id="positivePct" class="stat-value positive">0%</p>
+                </div>
+                <div class="stat-card">
+                    <h3>% Negative</h3>
+                    <p id="negativePct" class="stat-value negative">0%</p>
+                </div>
+                <div class="stat-card">
+                    <h3>% Neutral</h3>
+                    <p id="neutralPct" class="stat-value neutral">0%</p>
+                </div>
+            </div>
+
+            <div class="trends-section">
+                <h3>Top Complaint Keywords</h3>
+                <ul id="complaintList">
+                    <li>Upload data to see complaints...</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
